@@ -81,10 +81,6 @@ A command-line tool that reads SSH and firewall logs and flags brute-force login
 </tr>
 </table>
 
-### Certifications
-
-- **[Adding New Knowledge to LLMs](https://learn.nvidia.com/certificates?id=oYytL2XLQv2cPaLruCKj7g)**, NVIDIA Deep Learning Institute, November 2026
-
 ### Tools I use
 
 **Languages:** Python, C, Java, JavaScript, TypeScript, C#, SQL
