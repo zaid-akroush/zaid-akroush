@@ -79,6 +79,20 @@ A command-line tool that reads SSH and firewall logs and flags brute-force login
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+**[PricePulse](https://github.com/zaid-akroush/pricepulse)** · [live site](https://pricepulse-cw6.pages.dev)
+
+My BSc thesis: an electronics price tracker. Search Google Shopping in your country, set a target price on a wishlist item, and get an email when it drops. Prices are re-checked every 3 to 48 hours depending on how much they move.
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+
+</td>
+</tr>
 </table>
 
 ### Tools I use
