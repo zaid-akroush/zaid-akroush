@@ -1,4 +1,4 @@
-CS student at the University of Debrecen, Hungary. I build tools for AI coding agents, small languages and systems code, and I test how well coding agents handle Arabic.
+CS student at the University of Debrecen, Hungary. I build tools for AI coding agents and the security around them, small languages and systems code, and I test how well coding agents handle Arabic.
 
 ### Projects
 
@@ -13,6 +13,27 @@ Monitors Claude Code, Cursor, Codex and other coding assistants while they work.
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Textual](https://img.shields.io/badge/Textual-TUI-5A4FCF?style=flat-square)
 ![PyPI](https://img.shields.io/pypi/v/agentwatch-monitor?style=flat-square&logo=pypi&logoColor=white&label=PyPI)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[mcp-firewall](https://github.com/zaid-akroush/mcp-firewall)**
+
+A proxy that sits between a coding agent and its MCP servers. It blocks tool calls your policy forbids, strips API keys and tokens out of tool results, and logs every call. Python standard library only.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+**[agentbox](https://github.com/zaid-akroush/agentbox)**
+
+Runs a command in a Linux sandbox built from namespaces, cgroups and a hand-written seccomp-BPF filter, with memory, process and time limits. For trying out code an agent wrote.
+
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 </td>
 </tr>
